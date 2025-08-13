@@ -28,7 +28,7 @@ A dedicated system designed to manage and coordinate educational events like wor
 ## Technology Stack
 
 - **Backend**: Spring Boot, JPA, MySQL
-- **Frontend**: Angular
+- **Frontend**: React
 - **Security**: Spring Security, JWT
 
 ## Key Points to Note
