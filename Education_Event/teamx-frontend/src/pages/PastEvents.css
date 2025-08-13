@@ -1,0 +1,27 @@
+.past-events {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 40px 80px;
+  width:100%;
+}
+
+.past-events h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.event-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.event-card {
+  background-color: #f2f2f2;
+  padding: 20px;
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
