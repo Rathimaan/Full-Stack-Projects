@@ -1,0 +1,37 @@
+.footer {
+  /* background-color: #003049; */
+  color: white;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  text-align: center;
+  font-size: 14px;
+  margin-top: 40px;
+  width:100vw;
+  
+  
+}
+
+.footer p {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons img {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.2s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+
