@@ -14,8 +14,9 @@ const BookingDetails = () => {
 
     const token = localStorage.getItem('token');
     try {
+      const apiUrl = process.env.REACT_APP_API_URL || 'http://localhost:5000';
       const response = await axios.get(
-        `http://localhost:5000/api/student/registration-status/${studentId}`,
+        `${apiUrl}/api/student/registration-status/${studentId}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,

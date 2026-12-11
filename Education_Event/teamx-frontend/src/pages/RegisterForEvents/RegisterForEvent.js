@@ -30,8 +30,9 @@ const RegisterForEvent = () => {
         },
       };
 
+      const apiUrl = process.env.REACT_APP_API_URL || 'http://localhost:5000';
       const response = await axios.post(
-        `http://localhost:5000/api/student/register/${eventId}`,
+        `${apiUrl}/api/student/register/${eventId}`,
         payload,
         {
           headers: {

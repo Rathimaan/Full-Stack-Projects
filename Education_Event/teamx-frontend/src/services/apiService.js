@@ -1,9 +1,11 @@
 import axios from 'axios';
 import authService from './authService'; // make sure the path is correct
 
+const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000';
+
 // Create an axios instance
 const api = axios.create({
-  baseURL: 'http://localhost:5000', // Optional: Add your backend base URL here
+  baseURL: API_URL, // Optional: Add your backend base URL here
 });
 
 // Add a request interceptor to attach the token
@@ -51,7 +53,7 @@ export const updateEvent = (eventId, eventData) => {
 export const cancelRegistration = (registrationId) => {
   const token = localStorage.getItem('token');
   return axios.put(
-    `http://localhost:5000/api/student/cancel/${registrationId}`,
+    `${API_URL}/api/student/cancel/${registrationId}`,
     {},
     {
       headers: {

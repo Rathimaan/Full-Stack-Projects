@@ -47,7 +47,8 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 
             // Public endpoints
             .antMatchers(HttpMethod.POST, "/api/user/register").permitAll()
-            .antMatchers(HttpMethod.POST, "/api/user/authenticate").permitAll()
+.antMatchers(HttpMethod.POST, "/api/user/login").permitAll()
+.antMatchers(HttpMethod.POST, "/api/user/authenticate").permitAll()
 
             /// Institution-only endpoints
 .antMatchers(HttpMethod.POST, "/api/institution/event").hasRole("INSTITUTION")

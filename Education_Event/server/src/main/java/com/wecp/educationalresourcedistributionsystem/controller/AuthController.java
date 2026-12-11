@@ -35,8 +35,9 @@ public class AuthController {
         return ResponseEntity.status(201).body(savedUser);
     }
 
-    @PostMapping("/authenticate")
+    @PostMapping("/login")
     public ResponseEntity<?> createToken(@RequestBody LoginRequest loginRequest) {
+        System.out.println("LOGIN CONTROLLER HIT");
         System.out.println("🔐 LOGIN ATTEMPT");
         System.out.println("➡ Username: " + loginRequest.getUsername());
         System.out.println("➡ Password: " + loginRequest.getPassword());

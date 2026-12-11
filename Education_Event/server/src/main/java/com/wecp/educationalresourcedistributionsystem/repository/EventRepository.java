@@ -8,7 +8,7 @@ import org.springframework.stereotype.Repository;
 public interface EventRepository extends JpaRepository<Event, Long> {
 
 
-    // extend jpa repostiory and add custom method if needed
+    // extend jpa repository and add custom method if needed
 
     
 }

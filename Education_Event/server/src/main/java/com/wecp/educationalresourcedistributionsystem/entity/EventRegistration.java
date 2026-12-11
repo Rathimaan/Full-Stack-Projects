@@ -9,7 +9,6 @@ public class EventRegistration {
    @Id
    @GeneratedValue(strategy = GenerationType.IDENTITY)
    private Long id;
-
    private String status;
    private Long studentId;
 

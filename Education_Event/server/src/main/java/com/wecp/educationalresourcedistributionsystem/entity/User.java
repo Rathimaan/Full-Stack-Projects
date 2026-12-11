@@ -19,7 +19,7 @@ public class User {
     
     public User() {
     }
-
+ 
     public User(Long id, String username, String password, String email, String role) {
         this.id = id;
         this.username = username;

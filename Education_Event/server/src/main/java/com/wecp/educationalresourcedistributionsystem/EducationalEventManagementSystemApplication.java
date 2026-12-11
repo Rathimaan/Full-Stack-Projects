@@ -10,3 +10,4 @@ public class EducationalEventManagementSystemApplication {
         SpringApplication.run(EducationalEventManagementSystemApplication.class, args);
     }
 }
+   

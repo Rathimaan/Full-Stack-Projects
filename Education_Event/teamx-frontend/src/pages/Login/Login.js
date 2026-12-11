@@ -33,7 +33,7 @@ const Login = () => {
     };
 
     try {
-      const response = await httpService.post("/api/user/authenticate", credentials);
+      const response = await httpService.post("/api/user/login", credentials);
 
       const data = response.data;
       localStorage.setItem("token", data.token);
@@ -50,7 +50,7 @@ const Login = () => {
   return (
     <div className="login-container">
       <h2>EDUCATIONAL EVENT MANAGEMENT</h2>
-      <p id="mess">Please enter your user and password!</p>
+      <p id="mess">Please enter your username and password!</p>
 
       <form onSubmit={handleSubmit}>
         <div className="form-group">
@@ -61,7 +61,7 @@ const Login = () => {
             value={formData.username}
             onChange={handleChange}
             onBlur={handleBlur}
-            placeholder="name@example.com"
+            placeholder="enter your username"
             autoComplete="username"
           />
           {isInvalid("username") && (
